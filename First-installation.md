@@ -7,9 +7,14 @@
 5. Then add to the OAuth `http://localhost:17563`
 
 ![Gif of the instructions 4. and 5. ](https://media.giphy.com/media/z4aNsmEbVbvurWetOj/giphy.gif)
+
 6. After you created your new application navigate to the application tab. There you will find your newly created application and click on manage
 7. There you will find your ID of the client copy and also you will find the client's secret copy that
 
+![Gif of the instructions 6. and 7.](https://media.giphy.com/media/MCLbxMfVpuOov3SAGh/giphy.gif)
+
 8. Run the Python application and it will ask you first for the ID and then for the client's secret and then enter your login user name
+
+![Gif of the instruction 8,](https://media.giphy.com/media/SUdU9yeToQs3K5iRZ7/giphy.gif)
 
 9. And you are done :)
