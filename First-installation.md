@@ -5,6 +5,7 @@
 3. And install packages `pip install -r req.txt`
 4. After that go to the [Twitch developer console](https://dev.twitch.tv/console) and create a new application
 5. Then add to the OAuth `http://localhost:17563`
+
 ![Gif of the instructions 4. and 5. ](https://media.giphy.com/media/z4aNsmEbVbvurWetOj/giphy.gif)
 6. After you created your new application navigate to the application tab. There you will find your newly created application and click on manage
 7. There you will find your ID of the client copy and also you will find the client's secret copy that
