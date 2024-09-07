@@ -7,7 +7,7 @@ Takes only one argument. Just press one key. Good for dropping items for example
 ***
 
 2. ## Press key repeat
-press_key_repeat
+### press_key_repeat
 Take two arguments. First is the key and the second is the duration(float)
 
 ***
